@@ -1,0 +1,21 @@
+Week 9-27-25 – command line, File Management, and GitHub
+
+Goal for today = upload sample files from your computer to a GitHub repo, using git bash (windows)
+
+Git bash commands
+•	Pwd – print working directory 
+•	Ls – lets you view all the files in the current directory
+•	Cd - change directory  ( all directories have a forward slash  / ) 
+•	Cd .. – go back one directory
+•	Clear – clears the screen
+•	Mkdir – creates a new directory  (make directory)
+•	Touch = creates file 
+•	Rm- removes file
+•	git status -  shows status of files ready to upload to github
+Tap auto fills in what your typing 
+
+ 
+
+
+
+
